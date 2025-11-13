@@ -1,0 +1,60 @@
+body {
+    background-color: rgb(94, 94, 94);
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttons-container {
+    display: flex;
+}
+
+.row {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+button {
+    aspect-ratio: 1/1;
+    height: 10vmin;
+    font-size: 4.5vmin;
+    color: #1A1A1A;
+    background-color: #EEEEEE;
+    border: 0px;
+    border-color: #EEEEEE;
+}
+
+.zero {
+    aspect-ratio: 2/1;
+}
+
+.plus {
+    height: 20vmin;
+    width: 10vmin;
+}
+
+.equals {
+    height: 20vmin;
+    width: 10vmin;
+}
+
+.screen {
+    height: 10vmin;
+    aspect-ratio: 4/1;
+    font-size: 7vmin;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color: #EEEEEE;
+    background-color: #1A1A1A;
+    box-sizing: border-box;
+    padding: 2vmin;
+}
+
